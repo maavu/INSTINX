@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ettin-setnet"
+version = "0.1.0"
+description = "Hypothesis-First Shared-Prefix Encoding for Efficient Set-Level Decisions"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.2.0",
+    "safetensors>=0.4.2",
+    "tokenizers>=0.19.0",
+    "huggingface_hub>=0.23.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "transformers>=4.48.0",
+    "datasets>=2.19.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+    "tqdm>=4.66.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/maavu/INSTINX"
+Repository = "https://github.com/maavu/INSTINX"
+Demo = "https://huggingface.co/spaces/msvishnu/INSTINX"
+Paper = "https://doi.org/10.5281/zenodo.25130953"
+Weights = "https://huggingface.co/msvishnu/ettin-setnet-48m"
+
+[tool.setuptools.packages.find]
+include = ["ettin_setnet*"]

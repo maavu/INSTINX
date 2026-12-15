@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Model weights & training runs (host weights on Hugging Face Hub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.tar.gz
+runs/
+checkpoints/
+paper_artifacts/
+s1mb_cache/
+jev_work/
+suite-0.3/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
+wandb/
